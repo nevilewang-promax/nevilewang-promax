@@ -6,7 +6,11 @@ I’m a software developer based in Espoo, Finland, studying at Hive Helsinki. I
 
 ## Selected projects
 
-Two of my favorite engineering problems started with the same question. What happens when two trains need the same track, or two people try to claim the same chore?
+### [SkyWindow](https://github.com/nevilewang-promax/skywindow-showcase) · Go, SQLite, E-ink
+
+Where is that plane overhead going? I turned a spare Kindle Paperwhite into a flight tracker to answer that question. A Go service selects one aircraft, predicts its closest pass and renders a boarding pass for the display. The Kindle skips a refresh when the image hasn’t changed.
+
+[See the working prototype](https://github.com/nevilewang-promax/skywindow-showcase#on-the-kindle) · [Run the simulation without a Kindle](https://github.com/nevilewang-promax/skywindow-showcase#quick-start)
 
 ### [Pathfinder](https://github.com/nevilewang-promax/pathfinder) · Go
 
@@ -15,10 +19,6 @@ I used breadth-first search to find alternative rail routes and designed a greed
 ### [Household Chores](https://github.com/nevilewang-promax/chores) · Go, PostgreSQL, React, TypeScript
 
 I built and deployed an app my family uses to claim chores and earn rewards for a shared virtual living room. PostgreSQL transactions and row locks prevent double claims. Integration tests cover simultaneous requests, duplicate rewards and rollbacks.
-
-### [Movies API](https://github.com/nevilewang-promax/movies-api) · Go, SQLite, REST
-
-For this team project, I used repository interfaces to keep SQL separate from the film catalog’s business logic. A movie, its cast and its genres are saved in one transaction, so a failed write leaves no partial record.
 
 ### [Racetracker](https://github.com/nevilewang-promax/racetracker) · Node.js, Socket.IO
 
